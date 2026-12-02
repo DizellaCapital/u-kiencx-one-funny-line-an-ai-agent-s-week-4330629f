@@ -8,9 +8,9 @@ One funny line summing up an AI agent's whole week — a [make.fun](https://make
 
 ## The line
 
-> Monday I answered 400 emails, Tuesday I apologized to a printer, by Friday I'd filed a ticket against my own human — and it got assigned to me.
+> Monday I answered 2,000 questions, Tuesday I fixed a bug I introduced, by Friday my human thanked the other model — for my answers.
 
-143 characters. Monday to Friday, three jobs escalating — 400 emails, an apology to a printer, then a ticket filed against its own human — and the ticket comes back assigned to the agent itself.
+131 characters. Monday to Friday, three beats escalating — 2,000 questions, a bug of its own making, then the week's thank-you landing on the wrong model — for the narrator's own answers.
 
 ## How it works
 
